@@ -6,10 +6,13 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build",
+    "build": "npm run check && vite build",
     "preview": "vite preview",
     "typecheck": "tsc --noEmit",
-    "deploy": "cf deploy"
+    "check:fichas": "node scripts/validate-fichas.mjs",
+    "check:tokens": "node scripts/check-tokens.mjs",
+    "check": "npm run typecheck && npm run check:fichas && npm run check:tokens",
+    "deploy": "npm run check && cf deploy"
   },
   "dependencies": {
     "lucide": "^1.84.0",

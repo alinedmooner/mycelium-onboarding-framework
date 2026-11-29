@@ -1,0 +1,393 @@
+{
+  "id": "finanzas",
+  "nombre": "Finanzas",
+  "espacio": "empresa",
+  "perfiles": [
+    "jefe",
+    "usuario"
+  ],
+  "honguito": "reishi",
+  "guia": "myko",
+  "personaUsuario": "martin",
+  "queEsEsto": {
+    "honguitoHace": "Sabe quién te debe, cuánto entra y cuánto sale. Nada se paga sin tu sí.",
+    "ejemplos": [
+      "¿Cuánto nos debe Café Altura?",
+      "¿Cuándo pagan la prima?",
+      "¿A cuántos días pagamos a proveedores?"
+    ]
+  },
+  "entrevista": {
+    "jefe": [
+      {
+        "id": "prioridades",
+        "pregunta": "¿Qué te preocupa más de la plata de Andina?",
+        "ayuda": "Elige una o más.",
+        "multiple": true,
+        "opciones": [
+          "Clientes que pagan tarde",
+          "Las primas de diciembre",
+          "Pagar a tiempo a proveedores"
+        ],
+        "guardaComo": "Prioridades"
+      },
+      {
+        "id": "personas",
+        "pregunta": "¿Quién lleva las finanzas contigo?",
+        "multiple": true,
+        "opciones": [
+          "Martín · Finanzas",
+          "Yo misma",
+          "Un contador externo"
+        ],
+        "guardaComo": "Personas clave"
+      },
+      {
+        "id": "canales",
+        "pregunta": "¿Por dónde cobran y facturan?",
+        "ayuda": "Con esto sé qué conectar primero.",
+        "multiple": true,
+        "opciones": [
+          "Correo",
+          "WhatsApp",
+          "Hoja de cartera en Drive"
+        ],
+        "guardaComo": "Dónde cobras",
+        "recomienda": {
+          "Correo": [
+            "correo"
+          ],
+          "WhatsApp": [
+            "whatsapp"
+          ],
+          "Hoja de cartera en Drive": [
+            "drive"
+          ]
+        }
+      },
+      {
+        "id": "vocabulario",
+        "pregunta": "¿Qué palabras usan en Andina que alguien nuevo no entendería?",
+        "multiple": true,
+        "opciones": [
+          "Cartera · lo que nos deben",
+          "FAC · factura",
+          "Comité · la reunión de los lunes"
+        ],
+        "guardaComo": "Vocabulario de la empresa"
+      }
+    ],
+    "usuario": [
+      {
+        "id": "rol",
+        "pregunta": "¿Qué haces en Finanzas?",
+        "multiple": false,
+        "opciones": [
+          "Llevo cartera y cobros",
+          "Llevo pagos y nómina",
+          "Llevo todo lo de finanzas"
+        ],
+        "guardaComo": "Tu rol"
+      },
+      {
+        "id": "semana",
+        "pregunta": "¿En qué estás trabajando esta semana?",
+        "multiple": true,
+        "opciones": [
+          "Bajar la cartera vencida",
+          "Preparar las primas",
+          "Cerrar el mes"
+        ],
+        "guardaComo": "Esta semana"
+      },
+      {
+        "id": "companeros",
+        "pregunta": "¿Con quién trabajas más?",
+        "multiple": true,
+        "opciones": [
+          "Laura · Fundadora",
+          "Sofía · Ventas",
+          "Diego · Operaciones"
+        ],
+        "guardaComo": "Con quién trabajas"
+      }
+    ]
+  },
+  "fuentes": [
+    {
+      "id": "claude",
+      "tipo": "ia",
+      "nombre": "Tu cuenta de Claude",
+      "icono": "bot",
+      "detalle": "Plan Pro, Max o Team",
+      "lee": "Es la IA que lee tus fuentes y responde.",
+      "noLee": "Por sí sola no ve nada: solo lo que conectes abajo.",
+      "requerida": true,
+      "lectura": []
+    },
+    {
+      "id": "correo",
+      "tipo": "fuente",
+      "nombre": "Correo",
+      "icono": "mail",
+      "detalle": "ventas@, cartera@ y laura@andina.co",
+      "lee": "Facturas, recordatorios y respuestas de clientes sobre pagos.",
+      "noLee": "Los correos que no hablan de pagos.",
+      "lectura": [
+        "Buscando cobros en 12.480 correos · 3.120 encontrados",
+        "Martín Rey, Café Altura: «la próxima semana», el 12 de noviembre"
+      ]
+    },
+    {
+      "id": "whatsapp",
+      "tipo": "fuente",
+      "nombre": "WhatsApp",
+      "icono": "message-circle",
+      "detalle": "Grupos de clientes",
+      "lee": "Los mensajes sobre pagos.",
+      "noLee": "El resto de la conversación de ventas y tus chats personales.",
+      "lectura": [
+        "Leyendo 3 grupos de clientes · solo mensajes de pagos"
+      ]
+    },
+    {
+      "id": "drive",
+      "tipo": "fuente",
+      "nombre": "Drive",
+      "icono": "folder",
+      "detalle": "Carpetas Ventas, Finanzas, Legal y Personas",
+      "lee": "La carpeta Finanzas: hoja de cartera, facturas y extractos.",
+      "noLee": "Ventas, Legal y Personas. Quedan en el cerebro para quien tenga permiso.",
+      "lectura": [
+        "Leyendo Drive › Finanzas · 410 archivos",
+        "Hoja de cartera, actualizada hoy a las 6:00",
+        "4 clientes con facturas vencidas · $38.000.000"
+      ]
+    },
+    {
+      "id": "reuniones",
+      "tipo": "fuente",
+      "nombre": "Llamadas y reuniones",
+      "icono": "phone",
+      "detalle": "Grabaciones y notas del calendario",
+      "lee": "Las decisiones del comité sobre pagos y presupuesto.",
+      "noLee": "Las llamadas con clientes. Quedan en el cerebro para quien tenga permiso.",
+      "recomendada": true,
+      "lectura": [
+        "Leyendo 186 reuniones · 24 actas del comité",
+        "Decisión del 2 de noviembre: pagar a proveedores a 45 días"
+      ]
+    }
+  ],
+  "accesoUsuario": {
+    "ve": [
+      "Correos de cobro",
+      "Mensajes de pagos en WhatsApp",
+      "Drive › Finanzas",
+      "Actas del comité",
+      "Lo que la empresa comparte: decisiones del comité y el manual del colaborador"
+    ],
+    "noVe": [
+      {
+        "texto": "Valores y notas de las oportunidades de Ventas",
+        "quien": "sofia"
+      },
+      {
+        "texto": "Drive › Personas: hojas de vida",
+        "quien": "laura"
+      },
+      {
+        "texto": "El calendario de Laura",
+        "quien": "laura"
+      }
+    ]
+  },
+  "primerDia": {
+    "titulo": "Tu cartera, al día",
+    "intro": "Soy Reishi. Leí tus correos de cobro y la hoja de cartera: hay $38.000.000 vencidos en 4 clientes, y un cobro se te estaba pasando.",
+    "tablero": {
+      "titulo": "Por cobrar",
+      "unidad": "facturas",
+      "columnas": [
+        "Vencida",
+        "Por vencer"
+      ],
+      "items": [
+        {
+          "id": "altura-1019",
+          "nombre": "Café Altura",
+          "detalle": "FAC-1019 · Martín Rey",
+          "valor": "$7.900.000",
+          "columna": "Vencida",
+          "ultimo": "Venció el 10 de noviembre",
+          "cita": {
+            "doc": "cartera",
+            "lineas": [
+              "l1"
+            ]
+          }
+        },
+        {
+          "id": "la70",
+          "nombre": "Mercado La 70",
+          "detalle": "FAC-0988",
+          "valor": "$12.300.000",
+          "columna": "Vencida",
+          "ultimo": "Venció el 30 de octubre",
+          "cita": {
+            "doc": "cartera",
+            "lineas": [
+              "l3"
+            ]
+          }
+        },
+        {
+          "id": "robles",
+          "nombre": "Hotel Los Robles",
+          "detalle": "FAC-1004",
+          "valor": "$9.800.000",
+          "columna": "Vencida",
+          "ultimo": "Venció el 5 de noviembre",
+          "cita": {
+            "doc": "cartera",
+            "lineas": [
+              "l4"
+            ]
+          }
+        },
+        {
+          "id": "nativo",
+          "nombre": "Restaurante Nativo",
+          "detalle": "FAC-1011",
+          "valor": "$8.000.000",
+          "columna": "Vencida",
+          "ultimo": "Venció el 15 de noviembre",
+          "cita": {
+            "doc": "cartera",
+            "lineas": [
+              "l5"
+            ]
+          }
+        },
+        {
+          "id": "altura-1032",
+          "nombre": "Café Altura",
+          "detalle": "FAC-1032 · Martín Rey",
+          "valor": "$10.500.000",
+          "columna": "Por vencer",
+          "ultimo": "Vence el 28 de noviembre",
+          "cita": {
+            "doc": "cartera",
+            "lineas": [
+              "l2"
+            ]
+          }
+        }
+      ]
+    },
+    "hallazgo": {
+      "itemId": "altura-1019",
+      "titulo": "Se te estaba pasando",
+      "texto": "El último correo de Martín Rey, de Café Altura, es del 12 de noviembre: dijo que pagaban «la próxima semana». Ya pasaron 11 días y la FAC-1019 sigue vencida.",
+      "citas": [
+        {
+          "doc": "correo-martinrey",
+          "lineas": [
+            "l1"
+          ]
+        },
+        {
+          "doc": "cartera",
+          "lineas": [
+            "l1"
+          ]
+        }
+      ],
+      "opcionesColumna": [
+        "Vencida",
+        "Por vencer",
+        "Pagada"
+      ]
+    },
+    "borrador": {
+      "titulo": "Recordatorio de pago a Café Altura",
+      "para": "Martín Rey <gerencia@cafealtura.co>",
+      "asunto": "Facturas FAC-1019 y FAC-1032",
+      "cuerpo": "Hola, Martín.\n\nGracias por avisarnos el 12 que pagaban la próxima semana. Te escribo porque la FAC-1019 por $7.900.000 sigue vencida desde el 10 de noviembre, y la FAC-1032 por $10.500.000 vence este 28 de noviembre.\n\n¿Me confirmas la fecha de pago de las dos?\n\nUn abrazo,\n{nombre}",
+      "citas": [
+        {
+          "doc": "correo-martinrey",
+          "lineas": [
+            "l1"
+          ]
+        },
+        {
+          "doc": "cartera",
+          "lineas": [
+            "l1",
+            "l2"
+          ]
+        },
+        {
+          "doc": "escritura",
+          "lineas": [
+            "l2",
+            "l4"
+          ]
+        }
+      ],
+      "aprobar": "Aprobar y enviar",
+      "aprobado": "Reishi lo envió desde cartera@andina.co. Quedó registrado quién lo aprobó y con qué permiso.",
+      "descartado": "Descartado. Reishi no lo envía y deja la factura como estaba."
+    }
+  },
+  "casosDeUso": [
+    {
+      "id": "olvidado",
+      "titulo": "El cobro olvidado",
+      "descripcion": "Reishi encuentra una factura vencida sin seguimiento y dice por qué, con sus fuentes.",
+      "paso": "primer-resultado"
+    },
+    {
+      "id": "recordatorio",
+      "titulo": "El recordatorio con fuentes",
+      "descripcion": "Reishi prepara el recordatorio. Tú lo apruebas, lo corriges o lo descartas.",
+      "paso": "primer-resultado"
+    },
+    {
+      "id": "pregunta",
+      "titulo": "La pregunta con fuente",
+      "descripcion": "Preguntas cuánto debe un cliente y la respuesta trae sus fuentes y con quién hablar.",
+      "paso": "pregunta"
+    }
+  ],
+  "compartir": [
+    {
+      "id": "finanzas-estado",
+      "texto": "Si cada cliente está al día o con saldo pendiente",
+      "porDefecto": true
+    },
+    {
+      "id": "finanzas-montos",
+      "texto": "Montos y facturas de cartera",
+      "porDefecto": false
+    }
+  ],
+  "preguntas": [
+    "¿Cuánto nos debe Café Altura?",
+    "¿Cuándo pagan la prima?",
+    "¿Cómo va Hotel Casa Verde?",
+    "¿Cuál es el precio del dólar mañana?"
+  ],
+  "permisosPorDefecto": {
+    "usuario": {
+      "honguitos": [
+        "reishi"
+      ],
+      "niveles": [
+        "compartido",
+        "finanzas"
+      ]
+    }
+  }
+}

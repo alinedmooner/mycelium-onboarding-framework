@@ -1,0 +1,638 @@
+{
+  "id": "empresa",
+  "nombre": "Andina Alimentos",
+  "descripcion": "Distribuidora de alimentos con 28 personas. Vende café de origen y harinas a hoteles, restaurantes, panaderías y mercados.",
+  "busqueda": "12.480 correos, 1.204 archivos y 186 reuniones",
+  "noSabe": "No encuentro eso en el cerebro de Andina Alimentos, así que no te voy a inventar una respuesta.",
+  "areas": {
+    "direccion": "Dirección",
+    "ventas": "Ventas",
+    "finanzas": "Finanzas",
+    "operaciones": "Operaciones",
+    "personas": "Personas",
+    "compartido": "Toda la empresa"
+  },
+  "personas": [
+    {
+      "id": "laura",
+      "nombre": "Laura",
+      "rol": "Fundadora",
+      "area": "direccion",
+      "correo": "laura@andina.co"
+    },
+    {
+      "id": "sofia",
+      "nombre": "Sofía",
+      "rol": "Ventas",
+      "area": "ventas",
+      "correo": "sofia@andina.co"
+    },
+    {
+      "id": "martin",
+      "nombre": "Martín",
+      "rol": "Finanzas",
+      "area": "finanzas",
+      "correo": "martin@andina.co"
+    },
+    {
+      "id": "diego",
+      "nombre": "Diego",
+      "rol": "Operaciones",
+      "area": "operaciones",
+      "correo": "diego@andina.co"
+    }
+  ],
+  "documentos": [
+    {
+      "id": "llamada-paula",
+      "titulo": "Llamada con Paula Ríos, Hotel Casa Verde",
+      "tipo": "llamada",
+      "ubicacion": "Llamada grabada",
+      "fecha": "23 de noviembre",
+      "nivel": "ventas",
+      "fuente": "reuniones",
+      "lineas": [
+        {
+          "id": "m12",
+          "texto": "Minuto 12 · Paula: Hoy le compramos a otro proveedor, pero si el precio por volumen es bueno, cambiamos."
+        },
+        {
+          "id": "m14",
+          "texto": "Minuto 14 · Paula: Necesitamos 120 kg al mes de café de origen. ¿Qué precio nos pueden dejar?"
+        },
+        {
+          "id": "m15",
+          "texto": "Minuto 15 · Laura: A ese volumen serían unos $24.000.000 al año. Te mando la propuesta por correo."
+        },
+        {
+          "id": "m16",
+          "texto": "Minuto 16 · Paula: Comparamos con nuestro proveedor actual hasta el 4 de diciembre."
+        }
+      ]
+    },
+    {
+      "id": "correo-paula",
+      "titulo": "Correo de Paula Ríos, Hotel Casa Verde",
+      "tipo": "correo",
+      "ubicacion": "ventas@andina.co",
+      "fecha": "18 de noviembre",
+      "nivel": "ventas",
+      "fuente": "correo",
+      "lineas": [
+        {
+          "id": "l1",
+          "texto": "Asunto: Café para Hotel Casa Verde"
+        },
+        {
+          "id": "l2",
+          "texto": "Hola, Laura. Estamos revisando proveedores de café para 2026."
+        },
+        {
+          "id": "l3",
+          "texto": "¿Manejan precio por volumen para hoteles?"
+        }
+      ]
+    },
+    {
+      "id": "lista-precios",
+      "titulo": "Lista de precios 2026",
+      "tipo": "archivo",
+      "ubicacion": "Drive › Ventas",
+      "fecha": "actualizada el 2 de noviembre",
+      "nivel": "ventas",
+      "fuente": "drive",
+      "lineas": [
+        {
+          "id": "l1",
+          "texto": "Café de origen, kilo: $49.000."
+        },
+        {
+          "id": "l2",
+          "texto": "Desde 100 kg al mes: $46.000 el kilo."
+        },
+        {
+          "id": "l3",
+          "texto": "Harina para panadería, bulto de 50 kg: $118.000."
+        }
+      ]
+    },
+    {
+      "id": "reunion-elsol",
+      "titulo": "Reunión con Andrés Gil, Mercado El Sol",
+      "tipo": "reunion",
+      "ubicacion": "Notas de la reunión",
+      "fecha": "17 de noviembre",
+      "nivel": "ventas",
+      "fuente": "reuniones",
+      "lineas": [
+        {
+          "id": "l1",
+          "texto": "Andrés quiere café de origen y harinas para sus 3 sedes."
+        },
+        {
+          "id": "l2",
+          "texto": "Pidió una cotización con entrega cada quince días."
+        },
+        {
+          "id": "l3",
+          "texto": "Quedamos en mandarle la propuesta esa misma semana."
+        },
+        {
+          "id": "l4",
+          "texto": "Valor estimado: $31.000.000 al año."
+        }
+      ]
+    },
+    {
+      "id": "hilo-elsol",
+      "titulo": "Hilo con Andrés Gil, Mercado El Sol",
+      "tipo": "correo",
+      "ubicacion": "ventas@andina.co",
+      "fecha": "17 de noviembre",
+      "nivel": "ventas",
+      "fuente": "correo",
+      "lineas": [
+        {
+          "id": "l1",
+          "texto": "17 de noviembre · Andrés: Gracias por la reunión. Quedo atento a la cotización."
+        }
+      ]
+    },
+    {
+      "id": "whatsapp-brasa",
+      "titulo": "WhatsApp con Camila Ortega, Restaurante Brasa",
+      "tipo": "chat",
+      "ubicacion": "Grupo de clientes",
+      "fecha": "22 de noviembre",
+      "nivel": "ventas",
+      "fuente": "whatsapp",
+      "lineas": [
+        {
+          "id": "l1",
+          "texto": "Camila: Aceptamos la propuesta por $15.200.000 al año. Arrancamos el lunes."
+        }
+      ]
+    },
+    {
+      "id": "correo-trigofino",
+      "titulo": "Propuesta a Jorge Mesa, Panadería Trigo Fino",
+      "tipo": "correo",
+      "ubicacion": "ventas@andina.co",
+      "fecha": "20 de noviembre",
+      "nivel": "ventas",
+      "fuente": "correo",
+      "lineas": [
+        {
+          "id": "l1",
+          "texto": "Jorge, te envío la propuesta de harina para panadería por $9.500.000 al año."
+        }
+      ]
+    },
+    {
+      "id": "correo-laceiba",
+      "titulo": "Propuesta a Rosa Díaz, Hostal La Ceiba",
+      "tipo": "correo",
+      "ubicacion": "ventas@andina.co",
+      "fecha": "19 de noviembre",
+      "nivel": "ventas",
+      "fuente": "correo",
+      "lineas": [
+        {
+          "id": "l1",
+          "texto": "Rosa, aquí va la propuesta de café de origen por $6.800.000 al año."
+        }
+      ]
+    },
+    {
+      "id": "pedido-altura",
+      "titulo": "Orden de compra de Café Altura",
+      "tipo": "archivo",
+      "ubicacion": "Drive › Ventas",
+      "fecha": "12 de noviembre",
+      "nivel": "ventas",
+      "fuente": "drive",
+      "lineas": [
+        {
+          "id": "l1",
+          "texto": "Café Altura confirma el pedido anual por $18.400.000."
+        }
+      ]
+    },
+    {
+      "id": "estado-oportunidades",
+      "titulo": "Estado de oportunidades",
+      "tipo": "archivo",
+      "ubicacion": "Compartido por Ventas",
+      "fecha": "al día",
+      "nivel": "compartido",
+      "fuente": "drive",
+      "lineas": [
+        {
+          "id": "l1",
+          "texto": "Hotel Casa Verde · en negociación."
+        },
+        {
+          "id": "l2",
+          "texto": "Mercado El Sol · en contacto."
+        },
+        {
+          "id": "l3",
+          "texto": "Restaurante Brasa y Café Altura · ganados."
+        }
+      ]
+    },
+    {
+      "id": "escritura",
+      "titulo": "Tu forma de escribir",
+      "tipo": "perfil",
+      "ubicacion": "Aprendida de 340 correos tuyos",
+      "fecha": "",
+      "nivel": "compartido",
+      "fuente": "correo",
+      "lineas": [
+        {
+          "id": "l1",
+          "texto": "Saludas por el nombre: «Hola, Andrés.»"
+        },
+        {
+          "id": "l2",
+          "texto": "Agradeces lo último que pasó antes de proponer algo."
+        },
+        {
+          "id": "l3",
+          "texto": "Propones una fecha concreta para seguir."
+        },
+        {
+          "id": "l4",
+          "texto": "Cierras con «Un abrazo,» y tu nombre."
+        }
+      ]
+    },
+    {
+      "id": "acta-16nov",
+      "titulo": "Acta del comité",
+      "tipo": "acta",
+      "ubicacion": "Reunión de los lunes",
+      "fecha": "16 de noviembre",
+      "nivel": "compartido",
+      "fuente": "reuniones",
+      "lineas": [
+        {
+          "id": "l1",
+          "texto": "Minuto 18 · Decisión: subir 6% el precio del café desde enero."
+        },
+        {
+          "id": "l2",
+          "texto": "Minuto 31 · Decisión: contratar un conductor para las rutas del norte."
+        },
+        {
+          "id": "l3",
+          "texto": "Pendiente: Sofía avisa a los clientes del nuevo precio antes del 15 de diciembre."
+        }
+      ]
+    },
+    {
+      "id": "acta-2nov",
+      "titulo": "Acta del comité",
+      "tipo": "acta",
+      "ubicacion": "Reunión de los lunes",
+      "fecha": "2 de noviembre",
+      "nivel": "compartido",
+      "fuente": "reuniones",
+      "lineas": [
+        {
+          "id": "l1",
+          "texto": "Decisión: pagar a proveedores a 45 días."
+        },
+        {
+          "id": "l2",
+          "texto": "Responsable: Martín, de Finanzas."
+        }
+      ]
+    },
+    {
+      "id": "cartera",
+      "titulo": "Hoja de cartera",
+      "tipo": "archivo",
+      "ubicacion": "Drive › Finanzas",
+      "fecha": "actualizada hoy, 6:00",
+      "nivel": "finanzas",
+      "fuente": "drive",
+      "lineas": [
+        {
+          "id": "l1",
+          "texto": "Café Altura · FAC-1019 · $7.900.000 · venció el 10 de noviembre."
+        },
+        {
+          "id": "l2",
+          "texto": "Café Altura · FAC-1032 · $10.500.000 · vence el 28 de noviembre."
+        },
+        {
+          "id": "l3",
+          "texto": "Mercado La 70 · FAC-0988 · $12.300.000 · venció el 30 de octubre."
+        },
+        {
+          "id": "l4",
+          "texto": "Hotel Los Robles · FAC-1004 · $9.800.000 · venció el 5 de noviembre."
+        },
+        {
+          "id": "l5",
+          "texto": "Restaurante Nativo · FAC-1011 · $8.000.000 · venció el 15 de noviembre."
+        },
+        {
+          "id": "l6",
+          "texto": "Total vencido: $38.000.000."
+        }
+      ]
+    },
+    {
+      "id": "correo-martinrey",
+      "titulo": "Hilo con Martín Rey, Café Altura",
+      "tipo": "correo",
+      "ubicacion": "cartera@andina.co",
+      "fecha": "12 de noviembre",
+      "nivel": "finanzas",
+      "fuente": "correo",
+      "lineas": [
+        {
+          "id": "l1",
+          "texto": "12 de noviembre · Martín Rey: Les pagamos la próxima semana, sin falta."
+        }
+      ]
+    },
+    {
+      "id": "estado-clientes",
+      "titulo": "Estado de clientes",
+      "tipo": "archivo",
+      "ubicacion": "Compartido por Finanzas",
+      "fecha": "al día",
+      "nivel": "compartido",
+      "fuente": "drive",
+      "lineas": [
+        {
+          "id": "l1",
+          "texto": "Café Altura · con saldo vencido."
+        },
+        {
+          "id": "l2",
+          "texto": "Restaurante Brasa · al día."
+        },
+        {
+          "id": "l3",
+          "texto": "Hotel Casa Verde · todavía no es cliente."
+        }
+      ]
+    },
+    {
+      "id": "manual",
+      "titulo": "Manual del colaborador 2026",
+      "tipo": "archivo",
+      "ubicacion": "Drive › Personas",
+      "fecha": "34 páginas",
+      "nivel": "compartido",
+      "fuente": "drive",
+      "lineas": [
+        {
+          "id": "p12",
+          "texto": "Página 12 · Tienes 15 días hábiles de vacaciones al año. Se piden con dos semanas de anticipación."
+        },
+        {
+          "id": "p21",
+          "texto": "Página 21 · La prima de diciembre se paga a más tardar el 20 de diciembre, junto con la nómina de la segunda quincena."
+        }
+      ]
+    },
+    {
+      "id": "correo-martin-equipo",
+      "titulo": "Correo de Martín al equipo",
+      "tipo": "correo",
+      "ubicacion": "equipo@andina.co",
+      "fecha": "2 de noviembre",
+      "nivel": "compartido",
+      "fuente": "correo",
+      "lineas": [
+        {
+          "id": "l1",
+          "texto": "Este año la prima sale con la nómina de la segunda quincena de diciembre."
+        }
+      ]
+    }
+  ],
+  "respuestas": [
+    {
+      "id": "casa-verde",
+      "pregunta": "¿Cómo va Hotel Casa Verde?",
+      "claves": [
+        "casa verde",
+        "paula"
+      ],
+      "nivel": "ventas",
+      "desbloqueo": "ventas-detalle",
+      "dueno": "sofia",
+      "texto": "Va en negociación por unos $24.000.000 al año. Paula Ríos, de compras, pidió precio por volumen para 120 kg al mes de café de origen, y compara con su proveedor actual hasta el 4 de diciembre.",
+      "citas": [
+        {
+          "doc": "llamada-paula",
+          "lineas": [
+            "m14",
+            "m15",
+            "m16"
+          ]
+        }
+      ],
+      "requiere": [
+        "reuniones"
+      ],
+      "compartido": "Hotel Casa Verde está en negociación.",
+      "compartidoPor": "ventas-estado",
+      "compartidoCitas": [
+        {
+          "doc": "estado-oportunidades",
+          "lineas": [
+            "l1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "el-sol",
+      "pregunta": "¿Qué quedó pendiente con Mercado El Sol?",
+      "claves": [
+        "el sol",
+        "andres"
+      ],
+      "nivel": "ventas",
+      "desbloqueo": "ventas-detalle",
+      "dueno": "sofia",
+      "texto": "Mandarle la propuesta a Andrés Gil: café de origen y harinas para sus 3 sedes, con entrega cada quince días. Quedaron en enviarla esa semana, y su último correo, del 17 de noviembre, sigue sin respuesta.",
+      "textoTrasAprobar": "Ya salió. Hoy aprobaste el seguimiento a Andrés Gil con la propuesta para sus 3 sedes. Falta su respuesta.",
+      "borradorDe": "ventas",
+      "citas": [
+        {
+          "doc": "reunion-elsol",
+          "lineas": [
+            "l1",
+            "l2",
+            "l3"
+          ]
+        },
+        {
+          "doc": "hilo-elsol",
+          "lineas": [
+            "l1"
+          ]
+        }
+      ],
+      "requiere": [
+        "reuniones",
+        "correo"
+      ],
+      "compartido": "Mercado El Sol está en contacto.",
+      "compartidoPor": "ventas-estado",
+      "compartidoCitas": [
+        {
+          "doc": "estado-oportunidades",
+          "lineas": [
+            "l2"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "precio-cafe",
+      "pregunta": "¿Qué decidimos sobre el precio del café?",
+      "claves": [
+        "precio del cafe",
+        "subir el precio",
+        "6%"
+      ],
+      "nivel": "compartido",
+      "dueno": "laura",
+      "texto": "Subir 6% el precio del café desde enero. Lo decidió el comité del 16 de noviembre, y Sofía avisa a los clientes antes del 15 de diciembre.",
+      "citas": [
+        {
+          "doc": "acta-16nov",
+          "lineas": [
+            "l1",
+            "l3"
+          ]
+        }
+      ],
+      "requiere": [
+        "reuniones"
+      ]
+    },
+    {
+      "id": "cafe-altura",
+      "pregunta": "¿Cuánto nos debe Café Altura?",
+      "claves": [
+        "cafe altura",
+        "martin rey"
+      ],
+      "nivel": "finanzas",
+      "desbloqueo": "finanzas-montos",
+      "dueno": "martin",
+      "texto": "Café Altura debe $18.400.000 en dos facturas. La FAC-1019 por $7.900.000 venció el 10 de noviembre, y la FAC-1032 por $10.500.000 vence el 28 de noviembre. Martín Rey escribió el 12 de noviembre que pagaban «la próxima semana».",
+      "textoTrasAprobar": "Café Altura debe $18.400.000 en dos facturas: la FAC-1019 por $7.900.000, vencida desde el 10 de noviembre, y la FAC-1032 por $10.500.000, que vence el 28. Hoy aprobaste el recordatorio a Martín Rey.",
+      "borradorDe": "finanzas",
+      "citas": [
+        {
+          "doc": "cartera",
+          "lineas": [
+            "l1",
+            "l2"
+          ]
+        },
+        {
+          "doc": "correo-martinrey",
+          "lineas": [
+            "l1"
+          ]
+        }
+      ],
+      "requiere": [
+        "drive"
+      ],
+      "compartido": "Café Altura tiene saldo vencido.",
+      "compartidoPor": "finanzas-estado",
+      "compartidoCitas": [
+        {
+          "doc": "estado-clientes",
+          "lineas": [
+            "l1"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "prima",
+      "pregunta": "¿Cuándo pagan la prima?",
+      "claves": [
+        "prima"
+      ],
+      "nivel": "compartido",
+      "dueno": "martin",
+      "texto": "La prima de diciembre se paga a más tardar el 20 de diciembre, junto con la nómina de la segunda quincena.",
+      "citas": [
+        {
+          "doc": "manual",
+          "lineas": [
+            "p21"
+          ]
+        },
+        {
+          "doc": "correo-martin-equipo",
+          "lineas": [
+            "l1"
+          ]
+        }
+      ],
+      "requiere": [
+        "drive",
+        "correo"
+      ]
+    },
+    {
+      "id": "proveedores",
+      "pregunta": "¿A cuántos días pagamos a proveedores?",
+      "claves": [
+        "proveedores"
+      ],
+      "nivel": "compartido",
+      "dueno": "martin",
+      "texto": "A 45 días. Lo decidió el comité del 2 de noviembre, y lo lleva Martín, de Finanzas.",
+      "citas": [
+        {
+          "doc": "acta-2nov",
+          "lineas": [
+            "l1",
+            "l2"
+          ]
+        }
+      ],
+      "requiere": [
+        "reuniones"
+      ]
+    },
+    {
+      "id": "vacaciones",
+      "pregunta": "¿Cómo pido vacaciones?",
+      "claves": [
+        "vacaciones"
+      ],
+      "nivel": "compartido",
+      "texto": "Tienes 15 días hábiles al año. Se piden con dos semanas de anticipación.",
+      "citas": [
+        {
+          "doc": "manual",
+          "lineas": [
+            "p12"
+          ]
+        }
+      ],
+      "requiere": [
+        "drive"
+      ]
+    }
+  ]
+}

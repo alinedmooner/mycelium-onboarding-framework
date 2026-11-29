@@ -1,0 +1,165 @@
+{
+  "id": "personal",
+  "nombre": "Tu espacio personal",
+  "descripcion": "Un segundo cerebro solo tuyo: notas, agenda, diario y metas.",
+  "busqueda": "38 notas, 112 eventos y 12 entradas de diario",
+  "noSabe": "No encuentro eso en tu cerebro personal, así que no te voy a inventar una respuesta.",
+  "areas": {
+    "personal": "Personal"
+  },
+  "personas": [
+    { "id": "laura-personal", "nombre": "Laura", "rol": "Solo tú", "area": "personal" }
+  ],
+  "documentos": [
+    {
+      "id": "nota-17",
+      "titulo": "Nota del martes 17 de noviembre",
+      "tipo": "nota",
+      "ubicacion": "Notas",
+      "fecha": "17 de noviembre",
+      "nivel": "personal",
+      "fuente": "notas",
+      "lineas": [
+        { "id": "l1", "texto": "Quiero pasar más tiempo con clientes nuevos." },
+        { "id": "l2", "texto": "Otra vez la tarde se fue en cobros." }
+      ]
+    },
+    {
+      "id": "nota-18",
+      "titulo": "Nota del miércoles 18 de noviembre",
+      "tipo": "nota",
+      "ubicacion": "Notas",
+      "fecha": "18 de noviembre",
+      "nivel": "personal",
+      "fuente": "notas",
+      "lineas": [
+        { "id": "l1", "texto": "Los cobros me quitaron la tarde. Llegué tarde a la casa." }
+      ]
+    },
+    {
+      "id": "nota-19",
+      "titulo": "Nota del jueves 19 de noviembre",
+      "tipo": "nota",
+      "ubicacion": "Notas",
+      "fecha": "19 de noviembre",
+      "nivel": "personal",
+      "fuente": "notas",
+      "lineas": [
+        { "id": "l1", "texto": "Buen día. Cerramos con Restaurante Brasa." }
+      ]
+    },
+    {
+      "id": "nota-20",
+      "titulo": "Nota del viernes 20 de noviembre",
+      "tipo": "nota",
+      "ubicacion": "Notas",
+      "fecha": "20 de noviembre",
+      "nivel": "personal",
+      "fuente": "notas",
+      "lineas": [
+        { "id": "l1", "texto": "Tarde entera llamando a clientes que nos deben." }
+      ]
+    },
+    {
+      "id": "nota-23",
+      "titulo": "Tu entrada de hoy",
+      "tipo": "nota",
+      "ubicacion": "Diario por voz",
+      "fecha": "lunes 23 de noviembre, 10:42 p. m.",
+      "nivel": "personal",
+      "fuente": "diario",
+      "lineas": [
+        { "id": "l1", "texto": "Otra vez pasé la tarde persiguiendo pagos y no alcancé a preparar la reunión con Casa Verde." },
+        { "id": "l2", "texto": "Lo bueno: Paula nos pidió precio por volumen." },
+        { "id": "l3", "texto": "Siento que todo depende de mí. Quiero aprender a soltar." }
+      ]
+    },
+    {
+      "id": "metas",
+      "titulo": "Tus metas",
+      "tipo": "nota",
+      "ubicacion": "Notas",
+      "fecha": "",
+      "nivel": "personal",
+      "fuente": "notas",
+      "lineas": [
+        { "id": "l1", "texto": "Salir de la oficina a las 5:00 y llegar a los partidos de Mati." },
+        { "id": "l2", "texto": "Caminar 30 minutos al día." }
+      ]
+    },
+    {
+      "id": "cal-personal",
+      "titulo": "Tu calendario personal",
+      "tipo": "calendario",
+      "ubicacion": "Calendario",
+      "fecha": "próximas dos semanas",
+      "nivel": "personal",
+      "fuente": "calendario",
+      "lineas": [
+        { "id": "l1", "texto": "Sábado 28 de noviembre · Cumpleaños de mi mamá." },
+        { "id": "l2", "texto": "Martes 1 de diciembre, 7:30 a. m. · Cita médica de control." },
+        { "id": "l3", "texto": "Viernes 4 de diciembre · Último día para reservar las vacaciones en Santa Marta." },
+        { "id": "l4", "texto": "Miércoles 25 de noviembre, 5:30 p. m. · Partido de Mati." }
+      ]
+    },
+    {
+      "id": "salud",
+      "titulo": "Tu sueño",
+      "tipo": "archivo",
+      "ubicacion": "Salud",
+      "fecha": "última semana",
+      "nivel": "personal",
+      "fuente": "salud",
+      "lineas": [
+        { "id": "l1", "texto": "Anoche: 5 h 40 min." },
+        { "id": "l2", "texto": "Tres noches seguidas por debajo de 6 horas." }
+      ]
+    }
+  ],
+  "respuestas": [
+    {
+      "id": "mes",
+      "pregunta": "¿Qué dije que quería este mes?",
+      "claves": ["este mes", "queria", "quiero"],
+      "nivel": "personal",
+      "texto": "Pasar más tiempo con clientes nuevos, y salir de la oficina a las 5:00 para llegar a los partidos de Mati.",
+      "citas": [
+        { "doc": "nota-17", "lineas": ["l1"] },
+        { "doc": "metas", "lineas": ["l1"] }
+      ],
+      "requiere": ["notas"]
+    },
+    {
+      "id": "cita-medica",
+      "pregunta": "¿Cuándo es la cita médica?",
+      "claves": ["cita", "medic", "doctor"],
+      "nivel": "personal",
+      "texto": "El martes 1 de diciembre a las 7:30 a. m. Es la cita de control.",
+      "citas": [{ "doc": "cal-personal", "lineas": ["l2"] }],
+      "requiere": ["calendario"]
+    },
+    {
+      "id": "repite",
+      "pregunta": "¿Qué se repite en mi diario?",
+      "claves": ["repite", "patron", "diario"],
+      "nivel": "personal",
+      "texto": "En cuatro de tus últimas cinco entradas escribiste que los cobros te quitan la tarde.",
+      "citas": [
+        { "doc": "nota-17", "lineas": ["l2"] },
+        { "doc": "nota-18", "lineas": ["l1"] },
+        { "doc": "nota-20", "lineas": ["l1"] },
+        { "doc": "nota-23", "lineas": ["l1"] }
+      ],
+      "requiere": ["notas", "diario"]
+    },
+    {
+      "id": "sueno",
+      "pregunta": "¿Cómo he dormido esta semana?",
+      "claves": ["dormi", "sueno", "dormir"],
+      "nivel": "personal",
+      "texto": "Anoche dormiste 5 h 40 min, y llevas tres noches seguidas por debajo de 6 horas.",
+      "citas": [{ "doc": "salud", "lineas": ["l1", "l2"] }],
+      "requiere": ["salud"]
+    }
+  ]
+}

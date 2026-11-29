@@ -1,0 +1,417 @@
+{
+  "id": "ventas",
+  "nombre": "Ventas",
+  "espacio": "empresa",
+  "perfiles": [
+    "jefe",
+    "usuario"
+  ],
+  "honguito": "truffle",
+  "guia": "myko",
+  "personaUsuario": "sofia",
+  "queEsEsto": {
+    "honguitoHace": "Lleva tus clientes y oportunidades al día, leyendo tu correo, WhatsApp y llamadas.",
+    "ejemplos": [
+      "¿Cómo va Hotel Casa Verde?",
+      "¿Qué quedó pendiente con Mercado El Sol?",
+      "¿Qué decidimos sobre el precio del café?"
+    ]
+  },
+  "entrevista": {
+    "jefe": [
+      {
+        "id": "prioridades",
+        "pregunta": "¿Qué quieres lograr este año en ventas?",
+        "ayuda": "Elige una o más.",
+        "multiple": true,
+        "opciones": [
+          "Crecer ventas 15%",
+          "Abrir 3 hoteles nuevos",
+          "Que no se pierda ningún seguimiento"
+        ],
+        "guardaComo": "Prioridades"
+      },
+      {
+        "id": "personas",
+        "pregunta": "¿Quién lleva las ventas contigo?",
+        "multiple": true,
+        "opciones": [
+          "Sofía · Ventas",
+          "Yo misma",
+          "Un vendedor externo"
+        ],
+        "guardaComo": "Personas clave"
+      },
+      {
+        "id": "canales",
+        "pregunta": "¿Dónde hablas con tus clientes?",
+        "ayuda": "Con esto sé qué conectar primero.",
+        "multiple": true,
+        "opciones": [
+          "WhatsApp",
+          "Correo",
+          "Llamadas y reuniones"
+        ],
+        "guardaComo": "Dónde hablas con clientes",
+        "recomienda": {
+          "WhatsApp": [
+            "whatsapp"
+          ],
+          "Correo": [
+            "correo"
+          ],
+          "Llamadas y reuniones": [
+            "reuniones"
+          ]
+        }
+      },
+      {
+        "id": "vocabulario",
+        "pregunta": "¿Qué palabras usan en Andina que alguien nuevo no entendería?",
+        "multiple": true,
+        "opciones": [
+          "Café verde · café sin tostar",
+          "Cartera · lo que nos deben",
+          "Comité · la reunión de los lunes"
+        ],
+        "guardaComo": "Vocabulario de la empresa"
+      }
+    ],
+    "usuario": [
+      {
+        "id": "rol",
+        "pregunta": "¿Qué haces en Ventas?",
+        "multiple": false,
+        "opciones": [
+          "Llevo hoteles y restaurantes",
+          "Llevo panaderías y mercados",
+          "Llevo todas las cuentas"
+        ],
+        "guardaComo": "Tu rol"
+      },
+      {
+        "id": "semana",
+        "pregunta": "¿En qué estás trabajando esta semana?",
+        "multiple": true,
+        "opciones": [
+          "Cerrar Hotel Casa Verde",
+          "Seguir las propuestas abiertas",
+          "Avisar el nuevo precio del café"
+        ],
+        "guardaComo": "Esta semana"
+      },
+      {
+        "id": "companeros",
+        "pregunta": "¿Con quién trabajas más?",
+        "multiple": true,
+        "opciones": [
+          "Laura · Fundadora",
+          "Martín · Finanzas",
+          "Diego · Operaciones"
+        ],
+        "guardaComo": "Con quién trabajas"
+      }
+    ]
+  },
+  "fuentes": [
+    {
+      "id": "claude",
+      "tipo": "ia",
+      "nombre": "Tu cuenta de Claude",
+      "icono": "bot",
+      "detalle": "Plan Pro, Max o Team",
+      "lee": "Es la IA que lee tus fuentes y responde.",
+      "noLee": "Por sí sola no ve nada: solo lo que conectes abajo.",
+      "requerida": true,
+      "lectura": []
+    },
+    {
+      "id": "correo",
+      "tipo": "fuente",
+      "nombre": "Correo",
+      "icono": "mail",
+      "detalle": "ventas@, cartera@ y laura@andina.co",
+      "lee": "Los correos con clientes y proveedores.",
+      "noLee": "Los cobros de cartera@ y tus correos personales.",
+      "lectura": [
+        "Leyendo ventas@andina.co · 12.480 correos",
+        "Propuestas enviadas a Panadería Trigo Fino y Hostal La Ceiba",
+        "Hilo con Andrés Gil, Mercado El Sol: sin respuesta desde el 17 de noviembre"
+      ]
+    },
+    {
+      "id": "whatsapp",
+      "tipo": "fuente",
+      "nombre": "WhatsApp",
+      "icono": "message-circle",
+      "detalle": "Grupos de clientes",
+      "lee": "Los mensajes de los grupos de clientes.",
+      "noLee": "Tus chats personales.",
+      "lectura": [
+        "Leyendo 3 grupos de clientes",
+        "Restaurante Brasa aceptó la propuesta el 22 de noviembre"
+      ]
+    },
+    {
+      "id": "reuniones",
+      "tipo": "fuente",
+      "nombre": "Llamadas y reuniones",
+      "icono": "phone",
+      "detalle": "Grabaciones y notas del calendario",
+      "lee": "Lo que se dijo en llamadas y reuniones con clientes.",
+      "noLee": "Las reuniones que marques como privadas.",
+      "lectura": [
+        "Leyendo 186 reuniones",
+        "Llamada con Paula Ríos, Hotel Casa Verde: pidió precio por volumen",
+        "Reunión con Andrés Gil, Mercado El Sol: quedó una propuesta pendiente"
+      ]
+    },
+    {
+      "id": "drive",
+      "tipo": "fuente",
+      "nombre": "Drive",
+      "icono": "folder",
+      "detalle": "Carpetas Ventas, Finanzas, Legal y Personas",
+      "lee": "La carpeta Ventas: lista de precios, propuestas y órdenes de compra.",
+      "noLee": "Finanzas, Legal y Personas. Quedan en el cerebro para quien tenga permiso.",
+      "recomendada": true,
+      "lectura": [
+        "Leyendo Drive › Ventas · 214 archivos",
+        "Lista de precios 2026, actualizada el 2 de noviembre"
+      ]
+    }
+  ],
+  "accesoUsuario": {
+    "ve": [
+      "Correo de ventas",
+      "WhatsApp de clientes",
+      "Llamadas y reuniones con clientes",
+      "Drive › Ventas",
+      "Lo que la empresa comparte: decisiones del comité y el manual del colaborador"
+    ],
+    "noVe": [
+      {
+        "texto": "Montos y facturas de cartera",
+        "quien": "martin"
+      },
+      {
+        "texto": "Drive › Personas: nómina y hojas de vida",
+        "quien": "laura"
+      },
+      {
+        "texto": "El calendario de Laura",
+        "quien": "laura"
+      }
+    ]
+  },
+  "primerDia": {
+    "titulo": "Tu pipeline, armado solo",
+    "intro": "Soy Truffle. Leí tu correo, WhatsApp y llamadas: encontré 6 oportunidades, y una se te estaba pasando.",
+    "tablero": {
+      "titulo": "Oportunidades",
+      "unidad": "oportunidades",
+      "columnas": [
+        "Contacto",
+        "Propuesta",
+        "Negociación",
+        "Ganado"
+      ],
+      "items": [
+        {
+          "id": "el-sol",
+          "nombre": "Mercado El Sol",
+          "detalle": "Andrés Gil · compras",
+          "valor": "$31.000.000",
+          "columna": "Contacto",
+          "ultimo": "Reunión, 17 de noviembre",
+          "cita": {
+            "doc": "reunion-elsol",
+            "lineas": [
+              "l4"
+            ]
+          }
+        },
+        {
+          "id": "trigo-fino",
+          "nombre": "Panadería Trigo Fino",
+          "detalle": "Jorge Mesa · dueño",
+          "valor": "$9.500.000",
+          "columna": "Propuesta",
+          "ultimo": "Correo, 20 de noviembre",
+          "cita": {
+            "doc": "correo-trigofino",
+            "lineas": [
+              "l1"
+            ]
+          }
+        },
+        {
+          "id": "la-ceiba",
+          "nombre": "Hostal La Ceiba",
+          "detalle": "Rosa Díaz · administradora",
+          "valor": "$6.800.000",
+          "columna": "Propuesta",
+          "ultimo": "Correo, 19 de noviembre",
+          "cita": {
+            "doc": "correo-laceiba",
+            "lineas": [
+              "l1"
+            ]
+          }
+        },
+        {
+          "id": "casa-verde",
+          "nombre": "Hotel Casa Verde",
+          "detalle": "Paula Ríos · compras",
+          "valor": "$24.000.000",
+          "columna": "Negociación",
+          "ultimo": "Llamada, 23 de noviembre",
+          "cita": {
+            "doc": "llamada-paula",
+            "lineas": [
+              "m15"
+            ]
+          }
+        },
+        {
+          "id": "brasa",
+          "nombre": "Restaurante Brasa",
+          "detalle": "Camila Ortega · chef",
+          "valor": "$15.200.000",
+          "columna": "Ganado",
+          "ultimo": "WhatsApp, 22 de noviembre",
+          "cita": {
+            "doc": "whatsapp-brasa",
+            "lineas": [
+              "l1"
+            ]
+          }
+        },
+        {
+          "id": "altura",
+          "nombre": "Café Altura",
+          "detalle": "Martín Rey · gerente",
+          "valor": "$18.400.000",
+          "columna": "Ganado",
+          "ultimo": "Orden de compra, 12 de noviembre",
+          "cita": {
+            "doc": "pedido-altura",
+            "lineas": [
+              "l1"
+            ]
+          }
+        }
+      ]
+    },
+    "hallazgo": {
+      "itemId": "el-sol",
+      "titulo": "Se te estaba pasando",
+      "texto": "Mercado El Sol es la oportunidad más grande del pipeline. En la reunión del 17 de noviembre quedaron en mandarle la propuesta esa semana, y el último correo de Andrés sigue sin respuesta.",
+      "citas": [
+        {
+          "doc": "reunion-elsol",
+          "lineas": [
+            "l3",
+            "l4"
+          ]
+        },
+        {
+          "doc": "hilo-elsol",
+          "lineas": [
+            "l1"
+          ]
+        }
+      ],
+      "opcionesColumna": [
+        "Contacto",
+        "Propuesta",
+        "Negociación",
+        "Ganado",
+        "Perdido"
+      ]
+    },
+    "borrador": {
+      "titulo": "Seguimiento a Mercado El Sol",
+      "para": "Andrés Gil <compras@mercadoelsol.co>",
+      "asunto": "Propuesta de café y harinas para tus 3 sedes",
+      "cuerpo": "Hola, Andrés.\n\nGracias por la reunión del 17. Como hablamos, te mando la propuesta para tus 3 sedes: café de origen a $49.000 el kilo, o $46.000 si pasan de 100 kg al mes, y harina para panadería a $118.000 el bulto de 50 kg, con entrega cada quince días.\n\n¿Te parece si la revisamos el jueves?\n\nUn abrazo,\n{nombre}",
+      "citas": [
+        {
+          "doc": "reunion-elsol",
+          "lineas": [
+            "l1",
+            "l2"
+          ]
+        },
+        {
+          "doc": "lista-precios",
+          "lineas": [
+            "l1",
+            "l2",
+            "l3"
+          ]
+        },
+        {
+          "doc": "escritura",
+          "lineas": [
+            "l2",
+            "l3",
+            "l4"
+          ]
+        }
+      ],
+      "aprobar": "Aprobar y enviar",
+      "aprobado": "Truffle lo envió desde ventas@andina.co. Quedó registrado quién lo aprobó y con qué permiso.",
+      "descartado": "Descartado. Truffle no lo envía y deja la oportunidad como estaba."
+    }
+  },
+  "casosDeUso": [
+    {
+      "id": "olvidada",
+      "titulo": "La oportunidad olvidada",
+      "descripcion": "Truffle encuentra un cliente sin seguimiento y dice por qué, con sus fuentes.",
+      "paso": "primer-resultado"
+    },
+    {
+      "id": "borrador",
+      "titulo": "El borrador con fuentes",
+      "descripcion": "Truffle prepara el seguimiento. Tú lo apruebas, lo corriges o lo descartas.",
+      "paso": "primer-resultado"
+    },
+    {
+      "id": "pregunta",
+      "titulo": "La pregunta con fuente",
+      "descripcion": "Preguntas por un cliente y la respuesta trae sus fuentes y con quién hablar.",
+      "paso": "pregunta"
+    }
+  ],
+  "compartir": [
+    {
+      "id": "ventas-estado",
+      "texto": "En qué etapa va cada cliente",
+      "porDefecto": true
+    },
+    {
+      "id": "ventas-detalle",
+      "texto": "Valores, notas y contactos de cada oportunidad",
+      "porDefecto": false
+    }
+  ],
+  "preguntas": [
+    "¿Cómo va Hotel Casa Verde?",
+    "¿Qué decidimos sobre el precio del café?",
+    "¿Cuánto nos debe Café Altura?",
+    "¿Cuál es el precio del dólar mañana?"
+  ],
+  "permisosPorDefecto": {
+    "usuario": {
+      "honguitos": [
+        "truffle"
+      ],
+      "niveles": [
+        "compartido",
+        "ventas"
+      ]
+    }
+  }
+}
