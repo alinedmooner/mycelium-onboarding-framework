@@ -1,0 +1,29 @@
+{
+  "name": "solum",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Onboarding de Mycelium como framework reutilizable: un recorrido de cinco pasos que se arma desde una ficha por área.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "deploy": "cf deploy"
+  },
+  "dependencies": {
+    "lucide": "^1.84.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^2.0.0-beta.v.0",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "axe-core": "^4.14.1",
+    "cf": "^1.0.0-rc.6",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0"
+  }
+}
