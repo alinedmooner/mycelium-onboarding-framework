@@ -3,7 +3,7 @@ node_modules/
 dist/
 .cloudflare/
 
-# Adjuntos del reto: no se versionan (conversaciones privadas, PDF WIP, código de terceros)
+# Material de referencia: no se versiona
 *.zip
 *.pdf
 mentoria*/

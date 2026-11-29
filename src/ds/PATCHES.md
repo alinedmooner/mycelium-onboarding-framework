@@ -20,8 +20,6 @@ Cuatro componentes tenían textos fijos en inglés. Ahora aceptan la etiqueta co
 .al-control select option{color:var(--text-body);background-color:var(--surface-raised)}
 ```
 
-Conviene llevar este arreglo al design system original.
-
 ## Íconos
 
 `Icon` sigue leyendo `window.lucide`. El onboarding lo llena en `src/icons.ts` con solo los íconos que usa, en vez de cargar Lucide desde unpkg.
