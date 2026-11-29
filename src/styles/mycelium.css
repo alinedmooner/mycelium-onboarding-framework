@@ -1,0 +1,36 @@
+/*
+ * Capa de marca Mycelium sobre Alined Labs Design System.
+ *
+ * El DS es blanco y negro y reserva los tokens --accent* de su capa semántica para meter un color
+ * "editando solo este bloque". Mycelium entra solo por ahí: musgo como acento y teal para las señales
+ * (algo que está pasando ahora). Colores de la identidad "Forest Floor" de mycelium-ai.co/press.
+ * Es el único archivo fuera de src/ds/tokens/ con colores escritos a mano (lo verifica check:tokens).
+ *
+ * Contraste (WCAG AA, texto normal 4.5:1):
+ *   claro: #556746 sobre #FAFAFA 5.89:1 · sobre #FFFFFF 6.15:1 · sobre #EEF1EA (acento suave) 5.39:1
+ *   oscuro: #A8B59A sobre #000000 9.74:1 · sobre #0A0A0A 9.18:1 · #0B0A07 sobre #A8B59A 9.18:1
+ * El teal solo acompaña texto (punto de "en vivo"); nunca lleva información por sí solo.
+ * En claro (#15B89A sobre blanco, 2.51:1) no alcanzaría ni para texto ni para un control.
+ */
+
+[data-brand='mycelium'] {
+  --accent: #556746; /* moss-600 */
+  --accent-hover: #46563a;
+  --accent-active: #3a4830;
+  --accent-subtle: #eef1ea;
+  --accent-muted: #dde3d6;
+  --text-accent: #556746;
+  --text-on-accent: #ffffff;
+  --accent-signal: #15b89a; /* display teal */
+}
+
+[data-brand='mycelium'][data-theme='dark'] {
+  --accent: #a8b59a; /* moss-300 */
+  --accent-hover: #bcc7b0;
+  --accent-active: #cfd7c6;
+  --accent-subtle: rgba(168, 181, 154, 0.12);
+  --accent-muted: rgba(168, 181, 154, 0.24);
+  --text-accent: #a8b59a;
+  --text-on-accent: #0b0a07;
+  --accent-signal: #5eead4; /* bio teal */
+}
