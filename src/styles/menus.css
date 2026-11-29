@@ -1,0 +1,138 @@
+/*
+ * Menús desplegables del DS (componente Select) con la lista abierta diseñada.
+ *
+ * Usa el <select> personalizable (appearance: base-select): sigue siendo un <select> nativo,
+ * con su teclado, su lector de pantalla y el selector nativo del celular, pero la lista que se abre
+ * se puede estilizar. Los navegadores que todavía no lo soportan muestran el menú del sistema,
+ * con las opciones legibles en ambos temas (parche en src/ds/components/classes.css).
+ * Solo tokens del DS y los --accent* de la marca.
+ */
+
+/* Relleno lateral de la caja según el tamaño: la lista se alinea con el borde visible del control. */
+.al-control {
+  --menu-px: var(--input-px);
+}
+
+.al-control--sm {
+  --menu-px: var(--input-px-sm);
+}
+
+.al-control--lg {
+  --menu-px: var(--input-px-lg);
+}
+
+.al-control__chevron {
+  transition: transform var(--duration-base) var(--ease-standard);
+}
+
+@supports (appearance: base-select) {
+  .al-control select,
+  .al-control select::picker(select) {
+    appearance: base-select;
+  }
+
+  /* El DS ya dibuja su chevron: se oculta el del navegador y el del DS gira al abrir. */
+  .al-control select::picker-icon {
+    display: none;
+  }
+
+  .al-control:has(> select:open) .al-control__chevron {
+    transform: translateY(-50%) rotate(180deg);
+  }
+
+  .al-control select {
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+  }
+
+  /* La lista: capa flotante del DS (sombra media, hairline), alineada con el borde del control. */
+  .al-control select::picker(select) {
+    box-sizing: border-box;
+    min-inline-size: calc(anchor-size(self-inline) + 2 * (var(--menu-px) + var(--border-w)));
+    max-inline-size: min(30rem, calc(100vw - 2 * var(--space-4)));
+    max-block-size: min(22rem, 60dvh);
+    margin-block: calc(var(--space-1) + var(--border-w));
+    margin-inline: calc(-1 * (var(--menu-px) + var(--border-w)));
+    padding: var(--space-1);
+    border: var(--hairline);
+    border-radius: var(--radius-card);
+    background: var(--surface-raised);
+    color: var(--text-body);
+    box-shadow: var(--shadow-md);
+    opacity: 0;
+    translate: 0 calc(-1 * var(--space-1));
+    transition:
+      opacity var(--duration-fast) var(--ease-standard),
+      translate var(--duration-base) var(--ease-enter),
+      display var(--duration-base) allow-discrete,
+      overlay var(--duration-base) allow-discrete;
+  }
+
+  .al-control select:open::picker(select) {
+    opacity: 1;
+    translate: 0 0;
+  }
+
+  @starting-style {
+    .al-control select:open::picker(select) {
+      opacity: 0;
+      translate: 0 calc(-1 * var(--space-1));
+    }
+  }
+
+  .al-control select option {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    min-block-size: 36px;
+    padding: var(--space-2) var(--space-3);
+    border-radius: var(--radius-control);
+    background: transparent;
+    color: var(--text-body);
+    font: var(--type-body-sm);
+    white-space: normal;
+    cursor: pointer;
+    transition: var(--transition-color);
+  }
+
+  .al-control select option:hover {
+    background: var(--accent-subtle);
+  }
+
+  /* Con teclado, la opción activa se marca con el fondo y el contorno de foco del DS. */
+  .al-control select option:focus-visible {
+    background: var(--accent-subtle);
+    outline: var(--focus-outline);
+    outline-offset: calc(-1 * var(--border-w-strong));
+  }
+
+  .al-control select option:checked {
+    color: var(--text-accent);
+    font-weight: var(--weight-medium);
+  }
+
+  .al-control select option:disabled {
+    color: var(--text-disabled);
+    cursor: not-allowed;
+  }
+
+  /* La opción elegida lleva el check de Lucide (no un carácter), a la derecha y en el acento. */
+  .al-control select option::checkmark {
+    order: 1;
+    flex: none;
+    margin-inline-start: auto;
+    content: '';
+    inline-size: 16px;
+    block-size: 16px;
+    background-color: currentColor;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center / contain no-repeat;
+  }
+
+  @media (pointer: coarse) {
+    .al-control select option {
+      min-block-size: 44px;
+    }
+  }
+}
