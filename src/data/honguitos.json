@@ -1,0 +1,47 @@
+[
+  {
+    "id": "myko",
+    "nombre": "Myko",
+    "area": "Guía",
+    "descripcion": "La voz de Mycelium. Te acompaña en el onboarding.",
+    "imagen": "/honguitos/myko.webp",
+    "retrato": "/honguitos/myko-retrato.webp",
+    "estado": "guia"
+  },
+  {
+    "id": "truffle",
+    "nombre": "Truffle",
+    "area": "Ventas",
+    "descripcion": "Lleva tus clientes y oportunidades al día.",
+    "imagen": "/honguitos/truffle.webp",
+    "retrato": "/honguitos/truffle-retrato.webp",
+    "estado": "funcional"
+  },
+  {
+    "id": "reishi",
+    "nombre": "Reishi",
+    "area": "Finanzas",
+    "descripcion": "Sabe quién te debe, cuánto entra y cuánto sale.",
+    "imagen": "/honguitos/reishi.webp",
+    "retrato": "/honguitos/reishi-retrato.webp",
+    "estado": "ejemplo"
+  },
+  {
+    "id": "maitake",
+    "nombre": "Maitake",
+    "area": "Diario y coaching",
+    "descripcion": "Encuentra lo que se repite en lo que escribes.",
+    "imagen": "/honguitos/maitake.webp",
+    "retrato": "/honguitos/maitake-retrato.webp",
+    "estado": "ejemplo"
+  },
+  {
+    "id": "amanita",
+    "nombre": "Amanita",
+    "area": "Seguridad",
+    "descripcion": "Registra qué hizo cada honguito, con qué permiso y quién lo aprobó.",
+    "imagen": "/honguitos/amanita.webp",
+    "retrato": "/honguitos/amanita-retrato.webp",
+    "estado": "ejemplo"
+  }
+]

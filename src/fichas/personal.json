@@ -1,0 +1,310 @@
+{
+  "id": "personal",
+  "nombre": "Personal",
+  "espacio": "personal",
+  "perfiles": [
+    "individual"
+  ],
+  "honguito": "maitake",
+  "guia": "myko",
+  "queEsEsto": {
+    "honguitoHace": "Lee lo que escribes o dictas, lo cruza con tu agenda y te muestra lo que se repite.",
+    "ejemplos": [
+      "¿Qué dije que quería este mes?",
+      "¿Cuándo es la cita médica?",
+      "¿Qué se repite en mi diario?"
+    ]
+  },
+  "entrevista": {
+    "individual": [
+      {
+        "id": "cuidar",
+        "pregunta": "¿Qué quieres que tu cerebro te ayude a cuidar?",
+        "ayuda": "Elige una o más.",
+        "multiple": true,
+        "opciones": [
+          "Mi energía",
+          "Mi familia",
+          "Mis metas",
+          "Mi plata"
+        ],
+        "guardaComo": "Lo que cuidas"
+      },
+      {
+        "id": "prioridades",
+        "pregunta": "¿Cuáles son tus prioridades ahora?",
+        "multiple": true,
+        "opciones": [
+          "Salir de la oficina a las 5:00",
+          "Llegar a los partidos de Mati",
+          "Caminar 30 minutos al día"
+        ],
+        "guardaComo": "Prioridades"
+      },
+      {
+        "id": "personas",
+        "pregunta": "¿Quiénes son las personas que más te importan?",
+        "multiple": true,
+        "opciones": [
+          "Mati",
+          "Mi mamá",
+          "Mis amigas del colegio"
+        ],
+        "guardaComo": "Personas que importan"
+      },
+      {
+        "id": "diario",
+        "pregunta": "¿Has escrito un diario alguna vez?",
+        "ayuda": "No importa la respuesta: igual te armo uno.",
+        "multiple": false,
+        "opciones": [
+          "A diario",
+          "A veces",
+          "Antes sí",
+          "Nunca"
+        ],
+        "guardaComo": "Diario",
+        "recomienda": {
+          "A diario": [
+            "diario"
+          ],
+          "A veces": [
+            "diario"
+          ],
+          "Antes sí": [
+            "diario"
+          ],
+          "Nunca": [
+            "diario"
+          ]
+        }
+      }
+    ]
+  },
+  "fuentes": [
+    {
+      "id": "claude",
+      "tipo": "ia",
+      "nombre": "Tu cuenta de Claude",
+      "icono": "bot",
+      "detalle": "Plan Pro o Max",
+      "lee": "Es la IA que lee tus fuentes y responde.",
+      "noLee": "Por sí sola no ve nada: solo lo que conectes abajo.",
+      "requerida": true,
+      "lectura": []
+    },
+    {
+      "id": "notas",
+      "tipo": "fuente",
+      "nombre": "Notas",
+      "icono": "notebook-pen",
+      "detalle": "Apple Notes o Google Docs",
+      "lee": "Tus notas de las últimas dos semanas.",
+      "noLee": "Las carpetas que no elijas.",
+      "recomendada": true,
+      "lectura": [
+        "Leyendo 38 notas",
+        "El martes 17 escribiste que querías pasar más tiempo con clientes nuevos"
+      ]
+    },
+    {
+      "id": "calendario",
+      "tipo": "fuente",
+      "nombre": "Calendario personal",
+      "icono": "calendar",
+      "detalle": "Solo tus eventos personales",
+      "lee": "Tus eventos y recordatorios personales.",
+      "noLee": "El calendario de tu trabajo.",
+      "recomendada": true,
+      "lectura": [
+        "Leyendo 112 eventos",
+        "Partido de Mati, miércoles 25 a las 5:30 p. m."
+      ]
+    },
+    {
+      "id": "diario",
+      "tipo": "fuente",
+      "nombre": "Diario por voz",
+      "icono": "mic",
+      "detalle": "Dictas y Maitake transcribe",
+      "lee": "Lo que dictas o escribes en tu diario.",
+      "noLee": "Nada que no dictes o escribas.",
+      "lectura": [
+        "Leyendo 12 entradas de diario",
+        "Tu entrada de hoy, dictada a las 10:42 p. m."
+      ]
+    },
+    {
+      "id": "salud",
+      "tipo": "fuente",
+      "nombre": "Sueño y pasos",
+      "icono": "heart-pulse",
+      "detalle": "Opcional",
+      "lee": "Tus horas de sueño y tus pasos.",
+      "noLee": "Tu historia clínica.",
+      "opcional": true,
+      "lectura": [
+        "Leyendo la última semana de sueño",
+        "Tres noches seguidas por debajo de 6 horas"
+      ]
+    }
+  ],
+  "primerDia": {
+    "titulo": "Lo que se repite en ti",
+    "intro": "Soy Maitake. Leí tus notas, tu agenda y tu entrada de hoy. Hay algo que se repite.",
+    "tablero": {
+      "titulo": "Tus pendientes personales",
+      "unidad": "pendientes",
+      "columnas": [
+        "Esta semana",
+        "Más adelante"
+      ],
+      "items": [
+        {
+          "id": "partido",
+          "nombre": "Partido de Mati",
+          "detalle": "Miércoles 25 de noviembre",
+          "valor": "5:30 p. m.",
+          "columna": "Esta semana",
+          "ultimo": "Calendario",
+          "cita": {
+            "doc": "cal-personal",
+            "lineas": [
+              "l4"
+            ]
+          }
+        },
+        {
+          "id": "regalo",
+          "nombre": "Regalo de cumpleaños de tu mamá",
+          "detalle": "Antes del sábado 28",
+          "columna": "Esta semana",
+          "ultimo": "Calendario",
+          "cita": {
+            "doc": "cal-personal",
+            "lineas": [
+              "l1"
+            ]
+          }
+        },
+        {
+          "id": "cita",
+          "nombre": "Cita médica de control",
+          "detalle": "Martes 1 de diciembre",
+          "valor": "7:30 a. m.",
+          "columna": "Más adelante",
+          "ultimo": "Calendario",
+          "cita": {
+            "doc": "cal-personal",
+            "lineas": [
+              "l2"
+            ]
+          }
+        },
+        {
+          "id": "santa-marta",
+          "nombre": "Reservar las vacaciones en Santa Marta",
+          "detalle": "Antes del viernes 4 de diciembre",
+          "columna": "Más adelante",
+          "ultimo": "Calendario",
+          "cita": {
+            "doc": "cal-personal",
+            "lineas": [
+              "l3"
+            ]
+          }
+        }
+      ]
+    },
+    "hallazgo": {
+      "titulo": "Lo que se repite",
+      "encabezado": "Los cobros te quitan la tarde",
+      "texto": "En cuatro de tus últimas cinco entradas escribiste que los cobros te quitan la tarde. El martes 17 escribiste que querías pasar más tiempo con clientes nuevos.",
+      "pregunta": "¿Qué pasaría si alguien más llevara los recordatorios de pago y tú te quedaras con los clientes nuevos?",
+      "citas": [
+        {
+          "doc": "nota-17",
+          "lineas": [
+            "l1",
+            "l2"
+          ]
+        },
+        {
+          "doc": "nota-18",
+          "lineas": [
+            "l1"
+          ]
+        },
+        {
+          "doc": "nota-20",
+          "lineas": [
+            "l1"
+          ]
+        },
+        {
+          "doc": "nota-23",
+          "lineas": [
+            "l1"
+          ]
+        }
+      ]
+    },
+    "borrador": {
+      "titulo": "Tu entrada de hoy, ordenada",
+      "cuerpo": "Otra vez pasé la tarde persiguiendo pagos y no alcancé a preparar la reunión con Casa Verde. Lo bueno: Paula nos pidió precio por volumen. Siento que todo depende de mí. Quiero aprender a soltar.",
+      "etiquetas": [
+        "Ánimo: cansada",
+        "Energía: baja",
+        "Gratitud: la llamada con Paula"
+      ],
+      "citas": [
+        {
+          "doc": "nota-23",
+          "lineas": [
+            "l1",
+            "l2",
+            "l3"
+          ]
+        }
+      ],
+      "aprobar": "Guardar en tu diario",
+      "aprobado": "Guardada en tu diario. Maitake la va a cruzar con las próximas entradas.",
+      "descartado": "Descartada. No queda en tu diario."
+    }
+  },
+  "casosDeUso": [
+    {
+      "id": "patron",
+      "titulo": "El patrón con fuentes",
+      "descripcion": "Maitake muestra lo que se repite y en qué entradas lo escribiste.",
+      "paso": "primer-resultado"
+    },
+    {
+      "id": "entrada",
+      "titulo": "La entrada que corriges",
+      "descripcion": "Maitake ordena lo que dictaste. Tú lo guardas, lo corriges o lo descartas.",
+      "paso": "primer-resultado"
+    },
+    {
+      "id": "pregunta",
+      "titulo": "La pregunta con fuente",
+      "descripcion": "Preguntas por lo tuyo y la respuesta dice de qué nota o evento salió.",
+      "paso": "pregunta"
+    }
+  ],
+  "compartir": [],
+  "preguntas": [
+    "¿Qué dije que quería este mes?",
+    "¿Cuándo es la cita médica?",
+    "¿Qué se repite en mi diario?",
+    "¿Cómo he dormido esta semana?"
+  ],
+  "permisosPorDefecto": {
+    "usuario": {
+      "honguitos": [],
+      "niveles": [
+        "personal"
+      ]
+    }
+  }
+}

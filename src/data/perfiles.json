@@ -1,0 +1,32 @@
+[
+  {
+    "id": "jefe",
+    "nombre": "Jefe de empresa",
+    "rol": "superadmin",
+    "espacio": "empresa",
+    "tema": "dark",
+    "persona": "laura",
+    "pasos": ["que-es", "entrevista", "conectar", "primer-resultado", "pregunta", "equipo"],
+    "descripcion": "Superadmin. Conecta las fuentes, decide permisos y lanza Mycelium a su equipo."
+  },
+  {
+    "id": "usuario",
+    "nombre": "Usuario normal",
+    "rol": "usuario",
+    "espacio": "empresa",
+    "tema": "dark",
+    "persona": "",
+    "pasos": ["que-es", "entrevista", "conectar", "primer-resultado", "pregunta"],
+    "descripcion": "Empleado de un área. Llega por invitación y ve su honguito y lo compartido."
+  },
+  {
+    "id": "individual",
+    "nombre": "Persona individual",
+    "rol": "duenio",
+    "espacio": "personal",
+    "tema": "light",
+    "persona": "laura-personal",
+    "pasos": ["que-es", "entrevista", "conectar", "primer-resultado", "pregunta"],
+    "descripcion": "Su segundo cerebro personal. El mismo arranque, sin equipo ni permisos."
+  }
+]
