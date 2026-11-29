@@ -54,4 +54,3 @@ Cada enlace llega con los pasos anteriores ya resueltos.
 
 - Que se conecta a Gmail o WhatsApp de verdad: es una simulación con datos de ejemplo.
 - Que Reishi o Maitake funcionan hoy: son fichas de ejemplo. Solo Truffle está confirmado.
-- Que los tres casos de uso son los del reto: son nuestra propuesta, porque no teníamos el texto del reto.

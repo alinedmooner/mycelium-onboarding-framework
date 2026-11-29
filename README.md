@@ -107,8 +107,3 @@ src/
   copy.ts            textos del recorrido (traducir = duplicar este archivo y las fichas)
 scripts/             validate-fichas, check-tokens, axe-recorrido
 ```
-
-## Pendiente
-
-- El texto del reto no estaba entre los adjuntos. Los tres casos de uso son la propuesta aprobada mientras tanto.
-- Falta definir la fecha de entrega y si el repositorio va a GitHub (público o privado).
