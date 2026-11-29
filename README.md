@@ -4,7 +4,7 @@ Prototipo de la primera versión del onboarding de [Mycelium](https://mycelium-a
 
 **Prototipo:** https://solum.alinedlabs.co
 
-Datos de ejemplo de Andina Alimentos, la empresa ficticia del PDF "Mycelium por dentro". Nada se conecta ni se envía.
+Datos de ejemplo de Andina Alimentos, la empresa ficticia de «Mycelium por dentro». Nada se conecta ni se envía.
 
 ## Qué demuestra
 
@@ -78,7 +78,7 @@ Una conexión es de toda la empresa (el Drive tiene las carpetas Ventas, Finanza
 
 - **Alined Labs Design System.** Tokens, componentes, espaciado, tipografía (Onest y JetBrains Mono) y movimiento, copiados en `src/ds/`. El único cambio es un parche de idioma en cuatro componentes (`src/ds/PATCHES.md`).
 - **Marca Mycelium.** Entra solo por los tokens `--accent*`, que el DS reserva para eso: musgo como acento y teal para las señales (`src/styles/mycelium.css`, con los contrastes calculados). Los personajes son los oficiales del kit de prensa de Mycelium. Rompe dos reglas del DS a propósito: sin acento y sin ilustración.
-- **Tema.** La empresa va en modo oscuro y el espacio personal en claro, como en las pantallas del PDF.
+- **Tema.** La empresa va en modo oscuro y el espacio personal en claro, como en las pantallas de «Mycelium por dentro».
 - **Diseño responsivo.** Primero para celular (390 px) y luego 640, 768, 1024 y 1280. En celular, el panel de demostración se pliega.
 - **Menús desplegables.** El `Select` del DS usa el `<select>` personalizable (`appearance: base-select`), así que la lista abierta lleva el diseño del sistema (`src/styles/menus.css`). Sigue siendo un `<select>` nativo; en los navegadores sin soporte se ve el menú del sistema, con opciones legibles en ambos temas.
 - **Lo que no tiene.** Ni tours guiados, ni checklists, ni puntos o insignias, ni resúmenes diarios no pedidos. El indicador de pasos solo dice dónde vas.

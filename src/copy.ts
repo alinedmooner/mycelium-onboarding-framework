@@ -12,8 +12,8 @@ export function plantilla(texto: string, valores: T): string {
 export const copy = {
   demo: {
     eyebrow: 'Prototipo · reto Mycelium',
-    nota: 'Datos de ejemplo de Andina Alimentos, la empresa ficticia del PDF. Nada se conecta ni se envía.',
-    notaPersonal: 'Datos de ejemplo del espacio personal de Laura, del PDF. Nada se conecta ni se envía.',
+    nota: 'Datos de ejemplo de Andina Alimentos, la empresa ficticia de «Mycelium por dentro». Nada se conecta ni se envía.',
+    notaPersonal: 'Datos de ejemplo del espacio personal de Laura, de «Mycelium por dentro». Nada se conecta ni se envía.',
     perfil: 'Perfil',
     area: 'Área',
     paso: 'Ir al paso',
